@@ -9,3 +9,7 @@ build
 .externalNativeBuild
 upload_jcenter.sh
 gradle.properties
+example/agconnect-services.json
+example/key.jks
+example/mcs-services.json
+maven_public.gradle-backup
